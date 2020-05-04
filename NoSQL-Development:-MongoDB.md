@@ -1,5 +1,3 @@
-Chong Wang 19040821
-
 # Abstract
 MongoDB is a high-volume distributed NoSQL database that is able to effectively and efficiently store and process big data. This research paper will explore some MongoDB core principles of data model, Sharding and Replication technique.
 # I.	INTRODUCTION
