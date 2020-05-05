@@ -18,7 +18,7 @@ IoT-generate data have the characteristics of high volume, velocity and variety.
 ![](https://docs.mongodb.com/manual/_images/crud-annotated-document.bakedsvg.svg)
 ![](https://docs.mongodb.com/manual/_images/crud-annotated-collection.bakedsvg.svg)
 
-     Figure. MongoDB document, field and collection. [8]
+     Figure. MongoDB field, document and collection. [8]
 # III.	TECHNIQUE
 Each database is designed to work in a different domain to meet the functional and non-functional requirements [6]. Some techniques that are used in MongoDB to better adept big data storage.
 ## A.	Sharding
