@@ -60,6 +60,6 @@ This research paper is also presented on another Wiki Page.
   Wiki page:
 
     URL: 
-[https://nosql-development-mongodb.herokuapp.com](https://nosql-development-mongodb.herokuapp.com)
+       [https://nosql-development-mongodb.herokuapp.com](https://nosql-development-mongodb.herokuapp.com)
 
     QR code:
