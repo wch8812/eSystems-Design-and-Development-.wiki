@@ -1,4 +1,6 @@
-Chong Wang 19040821 crq2021@autuni.ac.nz
+Name: Chong Wang 
+Student ID: 19040821 
+Email: crq2021@autuni.ac.nz
 
 # Abstract
 MongoDB is a high-volume distributed NoSQL database that is able to effectively and efficiently store and process big data. This research paper will explore some MongoDB core principle.
