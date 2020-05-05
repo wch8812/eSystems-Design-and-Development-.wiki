@@ -10,6 +10,7 @@ The findings of this research paper will be illustrated in two sections. Section
 The difference between data models is the method they store and access data. MongoDB was developed based on the document store modal, and it stores the data as key-value pairs in Binary JSON (BSON) format document. This feature makes MongoDB high performance and horizontal scalability [3]. In the BSON files, the concept of table, row and columns in a relational database is transformed into a collection, document and field.
 
 IoT-generate data have the characteristics of high volume, velocity and variety. It needs to be stored in a database designed to overcome the rapid growth of big data [4]. Unlike relational databases, MongoDB documents do not need to set the same fields, fields do not need to be defined in advance and the same fields do not need the same data type. Therefore, the MongoDB does not need to store null values and can merge columns of the same expression in different data types from a relational database. It is not necessary to update the entire table when maintaining the structure of the table like a relational database. This makes the MongoDB reduce storage, reduce query time, and facilitate structure updates. MongoDB reduces the complexity of database design, reduces redundancy, and increases maintainability and scalability to meet the needs of big data storage. MongoDB is a good solution for high volume data set with constantly changing schema, but hard to deal with the data have many relations and a lot of normalization [5].
+
 ![](https://docs.mongodb.com/manual/_images/crud-annotated-document.bakedsvg.svg)
 ![](https://docs.mongodb.com/manual/_images/crud-annotated-collection.bakedsvg.svg)
 
@@ -18,11 +19,13 @@ IoT-generate data have the characteristics of high volume, velocity and variety.
 Each database is designed to work in a different domain to meet the functional and non-functional requirements [6]. Some techniques that are used in MongoDB to better adept big data storage.
 ## A.	Sharding
 High data volume and throughput of database applications will put a lot of pressure on the performance of a single machine. Using a data model with highly distributed storage catachrestic, MongoDB divides the data and stores them into several nodes. The database developer needs to set the configurations, and the database will automatically do the Sharding work. For client developers, MongoDB Sharding is transparent, and applications only need to operate on the data.
+
 ![](https://docs.mongodb.com/manual/_images/sharded-cluster-mixed.bakedsvg.svg)
 
      Figure. MongoDB Sarding work flow from client to servers. [8]
 ## B.	Replication
 Replication is one of the most important reliability techniques to overcome the significant challenge of improving fault tolerance for big data storage [7]. The architecture of MongoDB replication is that a Primary node connects with several Secondary nodes. The data will be directly updated into the Primary node and the operation will be recorded into oplog in the Primary node. Then Secondary nodes will read the oplog and update the data that what Primary node did. So that, the data on the Primary and Secondary nodes ensure the final consistency. When the Primary node fails, one Secondary node will be automatically selected as the Primary node, so that the database can run continuously.
+
 ![](https://docs.mongodb.com/manual/_images/replica-set-read-write-operations-primary.bakedsvg.svg)
 ![](https://docs.mongodb.com/manual/_images/replica-set-trigger-election.bakedsvg.svg)
 
