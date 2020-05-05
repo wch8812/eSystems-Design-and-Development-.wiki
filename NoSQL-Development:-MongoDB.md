@@ -54,3 +54,11 @@ MongoDB is a popular NoSQL database used in various field. Due to the difference
 [7]	R. Nachiappan, B. Javadi, R. N. Calheiros, and K. M. Matawie, "Cloud storage reliability for big data applications: A state of the art survey," Journal of Network and Computer Applications, vol. 97, pp. 35-47, 2017.
 
 [8]     MongoDB: https://www.mongodb.com
+
+This research paper is also presented on another Wiki Page.
+
+  Wiki page:
+
+    URL: [https://nosql-development-mongodb.herokuapp.com](https://nosql-development-mongodb.herokuapp.com)
+
+    QR code:
