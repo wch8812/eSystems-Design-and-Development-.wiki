@@ -57,9 +57,5 @@ MongoDB is a popular NoSQL database used in various field. Due to the difference
 
 This research paper is also presented on another Wiki Page.
 
-  Wiki page:
+[https://nosql-development-mongodb.herokuapp.com](https://nosql-development-mongodb.herokuapp.com)
 
-    URL: 
-       [https://nosql-development-mongodb.herokuapp.com](https://nosql-development-mongodb.herokuapp.com)
-
-    QR code:
